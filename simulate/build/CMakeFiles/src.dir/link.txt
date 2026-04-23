@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsrc.a CMakeFiles/src.dir/src/mujoco/glfw_adapter.cc.o CMakeFiles/src.dir/src/mujoco/glfw_dispatch.cc.o CMakeFiles/src.dir/src/mujoco/platform_ui_adapter.cc.o CMakeFiles/src.dir/src/mujoco/simulate.cc.o
+/usr/bin/ranlib libsrc.a
